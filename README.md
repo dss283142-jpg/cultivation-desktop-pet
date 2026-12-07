@@ -8,6 +8,18 @@
 
 本地用量读取器复用了 [CC Switch v4.0.49](https://github.com/farion1231/cc-switch/tree/v4.0.49) 的会话用量解析代码。该上游代码按 [MIT 许可证](https://github.com/farion1231/cc-switch/blob/v4.0.49/LICENSE) 分发，版权声明和完整许可证随内测 ZIP 中的 `CC-SWITCH-LICENSE.txt` 一同提供。
 
+## 支持统计的工具
+
+v1.0.6 可自动读取以下 18 个工具保存在本机的 Token 用量记录。
+
+- Codex、Claude Code、DeepSeek Harness、Gemini CLI、GitHub Copilot CLI、Grok Build
+- Kimi Code、MiniMax Code、WorkBuddy、CodeBuddy Code、CodeBuddy IDE、ZCode
+- OpenCode、Antigravity、Qoder、Hermes、Pi、Oh My Pi
+
+通过 WorkBuddy 等已支持的客户端调用 DeepSeek 时，只要客户端保存了可读取的 Token 用量记录，桌宠就能按该客户端的记录统计。
+
+在「修行 → 导入用量」还可以手动导入带用量的 DeepSeek API 响应（JSON 或 JSONL）、Claude Code 会话日志（JSONL）和 WorkBuddy Enterprise 消息事件报表（JSON）。
+
 ## Windows 内测
 
 [查看 v1.0.6 下载与发布说明](https://github.com/dss283142-jpg/cultivation-desktop-pet/releases/tag/v1.0.6)
